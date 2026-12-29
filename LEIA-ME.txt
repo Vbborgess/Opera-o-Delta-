@@ -1,0 +1,27 @@
+# OPERAÇÃO DELTA — Delegado PCSP
+
+## O que é
+Site estático e responsivo para estudo. Não exige instalação nem conhecimentos de programação para usar.
+
+## Como abrir
+Abra `index.html` no navegador. Os dados ficam salvos no armazenamento local desse navegador/aparelho.
+
+## Publicação gratuita
+Esta versão estática pode ser publicada gratuitamente no GitHub Pages:
+1. Crie uma conta gratuita em https://github.com/
+2. Crie um repositório público chamado `operacao-delta`.
+3. Envie o arquivo `index.html` para a raiz do repositório (botão Add file > Upload files).
+4. Em Settings > Pages, escolha Deploy from a branch, selecione `main` e `/root`, e salve.
+5. O GitHub exibirá o endereço público do site na mesma tela.
+
+A publicação exige que o titular da conta faça login e confirme as configurações. Eu não consigo criar uma conta nem publicar em nome do usuário sem acesso/autorização.
+
+## Limitações desta primeira versão
+- Questões incluídas são autorais para demonstração e treino, não questões oficiais VUNESP.
+- A correção de discursivas prepara um prompt para enviar ao ChatGPT; não há integração automática com IA nem chave de API embutida.
+- Progresso fica no navegador local; ainda não sincroniza entre dispositivos.
+- O radar legislativo é uma lista inicial de alterações a conferir. Não é atualização automática nem parecer jurídico.
+- O programa foi estruturado com base no edital DP 1/2023 enviado pelo candidato. Edital posterior prevalecerá.
+
+## Segurança
+Não inserir senhas, tokens ou chaves de API em arquivos públicos.
